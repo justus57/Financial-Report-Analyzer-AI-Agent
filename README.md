@@ -3,6 +3,10 @@
 Extracts text from a financial report PDF and runs a conversational agent that
 summarizes revenue trends, key metrics and insights, and remembers earlier questions.
 
+[![Live demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://financial-report-analyzer-ai-agent-jkasyoki.streamlit.app/)
+
+**Live app:** https://financial-report-analyzer-ai-agent-jkasyoki.streamlit.app/ (bring your own [Groq API key](https://console.groq.com/keys))
+
 ## Setup
 
 ```powershell
