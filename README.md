@@ -7,6 +7,12 @@ summarizes revenue trends, key metrics and insights, and remembers earlier quest
 
 **Live app:** https://financial-report-analyzer-ai-agent-jkasyoki.streamlit.app/ (bring your own [Groq API key](https://console.groq.com/keys))
 
+## Demo
+
+Load a report, extract every chart in one click, then review revenue, profit, cash flow and the balance sheet.
+
+![Demo: extracting and browsing all charts for Meta's Q1 2024 report](docs/demo.gif)
+
 ## Screenshots
 
 Analyzing [Meta's Q1 2024 earnings release](reports/Meta-Q1-2024-Earnings.pdf).
