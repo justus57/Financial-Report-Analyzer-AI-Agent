@@ -7,6 +7,26 @@ summarizes revenue trends, key metrics and insights, and remembers earlier quest
 
 **Live app:** https://financial-report-analyzer-ai-agent-jkasyoki.streamlit.app/ (bring your own [Groq API key](https://console.groq.com/keys))
 
+## Screenshots
+
+Analyzing [Meta's Q1 2024 earnings release](reports/Meta-Q1-2024-Earnings.pdf).
+
+**Overview and revenue breakdown:** report details, one-click extraction, and revenue by line, share and growth.
+
+![Overview and revenue breakdown](docs/screenshots/overview.png)
+
+**Profit & margins:** operating and net margins, with operating income by segment (losses in red).
+
+![Profit and margins](docs/screenshots/profit-margins.png)
+
+**Cash flow:** headline cash metrics and where operating cash went.
+
+![Cash flow](docs/screenshots/cash-flow.png)
+
+**Balance sheet:** key ratios and what the company owns versus how it is funded.
+
+![Balance sheet](docs/screenshots/balance-sheet.png)
+
 ## Setup
 
 ```powershell
